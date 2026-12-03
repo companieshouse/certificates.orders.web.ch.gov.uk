@@ -110,6 +110,11 @@
     "qs": "6.17.1",
     "uuid": "11.1.1",
     "@istanbuljs/load-nyc-config": "1.1.0",
-    "js-yaml": "^4.2.0"
+    "js-yaml": "^4.2.0",
+    "node-forge": "1.4.4",
+    "i18next": "^26.3.4",
+    "nodemon": {
+      "minimatch": "^11.0.10"
+    }
   }
 }
